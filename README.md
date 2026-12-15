@@ -37,146 +37,37 @@
 
 
 
-### 🌟 Featured Projects
+### 🌟 Recent Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center">🤖 Moda AI</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>AI Fashion Consultant</strong><br />
-        Analyzes outfits via camera for color harmony, fit accuracy, and trend scoring using Google Gemini.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=react,tailwind,gemini&theme=dark" />
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">⚡ Linkify</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/Linkify">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Global File Sharing</strong><br />
-        Lightning-fast, secure file sharing. No registration required, just drag, drop, and share globally.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=react,nodejs,express&theme=dark" />
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🎵 Catchey</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Musical Emotion Engine</strong><br />
-        Analyzes Tamil music lyrics using Gemini 1.5 Flash to visualize emotional resonance (Joy, Energy).
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=react,vite,gemini&theme=dark" />
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">🧠 Lumina AI</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/Lumina-AI">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Knowledge Engine</strong><br />
-        Neural distillation of PDFs/YouTube/Text into insights. Features adaptive quizzing and mastery analytics.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=react,supabase,vite&theme=dark" />
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🎓 Exam Pro</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/Exam-pro">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Assessment Platform</strong><br />
-        Comprehensive dashboard for teachers and students with tab-switch detection security.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=ts,react,tailwind&theme=dark" />
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">📚 AI Summarizer</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/AI-Summarizer">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Study Companion</strong><br />
-        Generates instant summaries, AI-powered quizzes, and performance analytics.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=react,gemini,tailwind&theme=dark" />
-      </div>
-    </td>
-  </tr>
-    <tr>
-    <td width="50%">
-      <h3 align="center">🚀 CareerPath AI</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/CareerPath-AI">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Future Guidance System</strong><br />
-        AI-driven career roadmap generator helping students navigate their professional journey.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=react,js,vercel&theme=dark" />
-      </div>
-    </td>
-    <td width="50%">
-      <h3 align="center">📈 Stock Alert</h3>
-      <div align="center">
-        <a href="https://github.com/SanjeevSanju1311/Stock-Alert-System">
-          <img src="https://img.shields.io/badge/View_Project-238636?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </div>
-      <br />
-      <p align="center">
-        <strong>Market Watch</strong><br />
-        Real-time stock monitoring tool that sends instant alerts for price changes and market shifts.
-      </p>
-      <div align="center">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" />
-      </div>
-    </td>
-  </tr>
-</table>
+| # | Project | Primary Language | Repository |
+|---:|---|---|---|
+| 1 | Exam Pro Teacher | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-Pro-Teacher) |
+| 2 | Ramesh Holidays | CSS | [View](https://github.com/SanjeevSanju1311/Ramesh-Holidays) |
+| 3 | Amman RTO | HTML | [View](https://github.com/SanjeevSanju1311/Amman-RTO) |
+| 4 | FlowCraft | TypeScript | [View](https://github.com/SanjeevSanju1311/FlowCraft) |
+| 5 | StudyHub | TypeScript | [View](https://github.com/SanjeevSanju1311/StudyHub) |
+| 6 | UPI Split | JavaScript | [View](https://github.com/SanjeevSanju1311/UPI-Split) |
+| 7 | PalletteLab | JavaScript | [View](https://github.com/SanjeevSanju1311/PalletteLab) |
+| 8 | Exam Pro Backend | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-pro-Backend) |
+| 9 | TermsGuard AI | JavaScript | [View](https://github.com/SanjeevSanju1311/TermsGaurd-AI) |
+| 10 | Sanjeev Portfolio | JavaScript | [View](https://github.com/SanjeevSanju1311/sanjeev-portfolio) |
+| 11 | Moda AI Fashion Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer) |
+| 12 | Peak Web | TypeScript | [View](https://github.com/SanjeevSanju1311/peak-web) |
+| 13 | Xenthis Website | CSS | [View](https://github.com/SanjeevSanju1311/xenthis-website) |
+| 14 | AI Summarizer | TypeScript | [View](https://github.com/SanjeevSanju1311/AI-Summarizer) |
+| 15 | Exam Pro | TypeScript | [View](https://github.com/SanjeevSanju1311/Exam-pro) |
+| 16 | Catchey Vibe Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer) |
+| 17 | Linkify | JavaScript | [View](https://github.com/SanjeevSanju1311/Linkify) |
+| 18 | Lumina AI | TypeScript | [View](https://github.com/SanjeevSanju1311/Lumina-AI) |
+| 19 | CareerPath AI | — | [View](https://github.com/SanjeevSanju1311/CareerPath-AI) |
+| 20 | Portfolio | CSS | [View](https://github.com/SanjeevSanju1311/Portfolio-) |
+| 21 | Weather Application | — | [View](https://github.com/SanjeevSanju1311/weather-application) |
+| 22 | Smart Voting System | — | [View](https://github.com/SanjeevSanju1311/smart-voting-system) |
+| 23 | Stock Alert System | JavaScript | [View](https://github.com/SanjeevSanju1311/Stock-Alert-System) |
+| 24 | QR Code Generator 2.0 | JavaScript | [View](https://github.com/SanjeevSanju1311/qr-code-generator-2.0) |
+| 25 | Simple Calculator | JavaScript | [View](https://github.com/SanjeevSanju1311/simple-calculator-) |
+| 26 | QR Code Generator | CSS | [View](https://github.com/SanjeevSanju1311/qr-code-generator) |
+| 27 | To-Do List | CSS | [View](https://github.com/SanjeevSanju1311/to-do-list) |
 
 ---
 
