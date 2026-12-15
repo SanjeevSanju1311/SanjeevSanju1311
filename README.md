@@ -39,35 +39,155 @@
 
 ### 🌟 Recent Projects
 
-| # | Project | Primary Language | Repository |
-|---:|---|---|---|
-| 1 | Exam Pro Teacher | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-Pro-Teacher) |
-| 2 | Ramesh Holidays | CSS | [View](https://github.com/SanjeevSanju1311/Ramesh-Holidays) |
-| 3 | Amman RTO | HTML | [View](https://github.com/SanjeevSanju1311/Amman-RTO) |
-| 4 | FlowCraft | TypeScript | [View](https://github.com/SanjeevSanju1311/FlowCraft) |
-| 5 | StudyHub | TypeScript | [View](https://github.com/SanjeevSanju1311/StudyHub) |
-| 6 | UPI Split | JavaScript | [View](https://github.com/SanjeevSanju1311/UPI-Split) |
-| 7 | PalletteLab | JavaScript | [View](https://github.com/SanjeevSanju1311/PalletteLab) |
-| 8 | Exam Pro Backend | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-pro-Backend) |
-| 9 | TermsGuard AI | JavaScript | [View](https://github.com/SanjeevSanju1311/TermsGaurd-AI) |
-| 10 | Sanjeev Portfolio | JavaScript | [View](https://github.com/SanjeevSanju1311/sanjeev-portfolio) |
-| 11 | Moda AI Fashion Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer) |
-| 12 | Peak Web | TypeScript | [View](https://github.com/SanjeevSanju1311/peak-web) |
-| 13 | Xenthis Website | CSS | [View](https://github.com/SanjeevSanju1311/xenthis-website) |
-| 14 | AI Summarizer | TypeScript | [View](https://github.com/SanjeevSanju1311/AI-Summarizer) |
-| 15 | Exam Pro | TypeScript | [View](https://github.com/SanjeevSanju1311/Exam-pro) |
-| 16 | Catchey Vibe Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer) |
-| 17 | Linkify | JavaScript | [View](https://github.com/SanjeevSanju1311/Linkify) |
-| 18 | Lumina AI | TypeScript | [View](https://github.com/SanjeevSanju1311/Lumina-AI) |
-| 19 | CareerPath AI | — | [View](https://github.com/SanjeevSanju1311/CareerPath-AI) |
-| 20 | Portfolio | CSS | [View](https://github.com/SanjeevSanju1311/Portfolio-) |
-| 21 | Weather Application | — | [View](https://github.com/SanjeevSanju1311/weather-application) |
-| 22 | Smart Voting System | — | [View](https://github.com/SanjeevSanju1311/smart-voting-system) |
-| 23 | Stock Alert System | JavaScript | [View](https://github.com/SanjeevSanju1311/Stock-Alert-System) |
-| 24 | QR Code Generator 2.0 | JavaScript | [View](https://github.com/SanjeevSanju1311/qr-code-generator-2.0) |
-| 25 | Simple Calculator | JavaScript | [View](https://github.com/SanjeevSanju1311/simple-calculator-) |
-| 26 | QR Code Generator | CSS | [View](https://github.com/SanjeevSanju1311/qr-code-generator) |
-| 27 | To-Do List | CSS | [View](https://github.com/SanjeevSanju1311/to-do-list) |
+<div align="center">
+  <strong>A showcase of things I've been building</strong><br />
+  <sub>27 projects · JavaScript · TypeScript · CSS · HTML</sub>
+</div>
+
+<br />
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Exam-Pro-Teacher">01 &nbsp; Exam Pro Teacher ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Exam-Pro-Teacher">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Ramesh-Holidays">02 &nbsp; Ramesh Holidays ↗</a></h3>
+      <p><code>CSS</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Ramesh-Holidays">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Amman-RTO">03 &nbsp; Amman RTO ↗</a></h3>
+      <p><code>HTML</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Amman-RTO">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/FlowCraft">04 &nbsp; FlowCraft ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/FlowCraft">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/StudyHub">05 &nbsp; StudyHub ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/StudyHub">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/UPI-Split">06 &nbsp; UPI Split ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/UPI-Split">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/PalletteLab">07 &nbsp; PalletteLab ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/PalletteLab">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Exam-pro-Backend">08 &nbsp; Exam Pro Backend ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Exam-pro-Backend">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/TermsGaurd-AI">09 &nbsp; TermsGuard AI ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/TermsGaurd-AI">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/sanjeev-portfolio">10 &nbsp; Sanjeev Portfolio ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/sanjeev-portfolio">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer">11 &nbsp; Moda AI Fashion Analyzer ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/peak-web">12 &nbsp; Peak Web ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/peak-web">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/xenthis-website">13 &nbsp; Xenthis Website ↗</a></h3>
+      <p><code>CSS</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/xenthis-website">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/AI-Summarizer">14 &nbsp; AI Summarizer ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/AI-Summarizer">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Exam-pro">15 &nbsp; Exam Pro ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Exam-pro">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer">16 &nbsp; Catchey Vibe Analyzer ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Linkify">17 &nbsp; Linkify ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Linkify">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Lumina-AI">18 &nbsp; Lumina AI ↗</a></h3>
+      <p><code>TypeScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Lumina-AI">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/CareerPath-AI">19 &nbsp; CareerPath AI ↗</a></h3>
+      <p><code>Language not specified</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/CareerPath-AI">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Portfolio-">20 &nbsp; Portfolio ↗</a></h3>
+      <p><code>CSS</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Portfolio-">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/weather-application">21 &nbsp; Weather Application ↗</a></h3>
+      <p><code>Language not specified</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/weather-application">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/smart-voting-system">22 &nbsp; Smart Voting System ↗</a></h3>
+      <p><code>Language not specified</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/smart-voting-system">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/Stock-Alert-System">23 &nbsp; Stock Alert System ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/Stock-Alert-System">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/qr-code-generator-2.0">24 &nbsp; QR Code Generator 2.0 ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/qr-code-generator-2.0">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/simple-calculator-">25 &nbsp; Simple Calculator ↗</a></h3>
+      <p><code>JavaScript</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/simple-calculator-">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/qr-code-generator">26 &nbsp; QR Code Generator ↗</a></h3>
+      <p><code>CSS</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/qr-code-generator">Explore repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SanjeevSanju1311/to-do-list">27 &nbsp; To-Do List ↗</a></h3>
+      <p><code>CSS</code> &nbsp; · &nbsp; <a href="https://github.com/SanjeevSanju1311/to-do-list">Explore repository</a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>Looking for more?</h3>
+      <p><a href="https://github.com/SanjeevSanju1311?tab=repositories">Browse all repositories →</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
