@@ -37,37 +37,147 @@
 
 
 
-### 🌟 Recent Projects
+## 🚀 Featured Projects & AI Solutions
 
-| # | Project | Primary Language | Repository |
-|---:|---|---|---|
-| 1 | Exam Pro Teacher | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-Pro-Teacher) |
-| 2 | Ramesh Holidays | CSS | [View](https://github.com/SanjeevSanju1311/Ramesh-Holidays) |
-| 3 | Amman RTO | HTML | [View](https://github.com/SanjeevSanju1311/Amman-RTO) |
-| 4 | FlowCraft | TypeScript | [View](https://github.com/SanjeevSanju1311/FlowCraft) |
-| 5 | StudyHub | TypeScript | [View](https://github.com/SanjeevSanju1311/StudyHub) |
-| 6 | UPI Split | JavaScript | [View](https://github.com/SanjeevSanju1311/UPI-Split) |
-| 7 | PalletteLab | JavaScript | [View](https://github.com/SanjeevSanju1311/PalletteLab) |
-| 8 | Exam Pro Backend | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-pro-Backend) |
-| 9 | TermsGuard AI | JavaScript | [View](https://github.com/SanjeevSanju1311/TermsGaurd-AI) |
-| 10 | Sanjeev Portfolio | JavaScript | [View](https://github.com/SanjeevSanju1311/sanjeev-portfolio) |
-| 11 | Moda AI Fashion Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer) |
-| 12 | Peak Web | TypeScript | [View](https://github.com/SanjeevSanju1311/peak-web) |
-| 13 | Xenthis Website | CSS | [View](https://github.com/SanjeevSanju1311/xenthis-website) |
-| 14 | AI Summarizer | TypeScript | [View](https://github.com/SanjeevSanju1311/AI-Summarizer) |
-| 15 | Exam Pro | TypeScript | [View](https://github.com/SanjeevSanju1311/Exam-pro) |
-| 16 | Catchey Vibe Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer) |
-| 17 | Linkify | JavaScript | [View](https://github.com/SanjeevSanju1311/Linkify) |
-| 18 | Lumina AI | TypeScript | [View](https://github.com/SanjeevSanju1311/Lumina-AI) |
-| 19 | CareerPath AI | — | [View](https://github.com/SanjeevSanju1311/CareerPath-AI) |
-| 20 | Portfolio | CSS | [View](https://github.com/SanjeevSanju1311/Portfolio-) |
-| 21 | Weather Application | — | [View](https://github.com/SanjeevSanju1311/weather-application) |
-| 22 | Smart Voting System | — | [View](https://github.com/SanjeevSanju1311/smart-voting-system) |
-| 23 | Stock Alert System | JavaScript | [View](https://github.com/SanjeevSanju1311/Stock-Alert-System) |
-| 24 | QR Code Generator 2.0 | JavaScript | [View](https://github.com/SanjeevSanju1311/qr-code-generator-2.0) |
-| 25 | Simple Calculator | JavaScript | [View](https://github.com/SanjeevSanju1311/simple-calculator-) |
-| 26 | QR Code Generator | CSS | [View](https://github.com/SanjeevSanju1311/qr-code-generator) |
-| 27 | To-Do List | CSS | [View](https://github.com/SanjeevSanju1311/to-do-list) |
+*Architecting intelligent systems • Full-stack • Autonomous agents*
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🛡️ TermsGuard AI</h3>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/GenAI-8E75B2?style=flat" />
+      </p>
+      <p>AI-powered legal document analyzer that detects hidden risks, summarizes complex policies, and scores safety in seconds.</p>
+      <p>
+        ⭐ 42 &nbsp; <strong>250+ Analyzed</strong>
+      </p>
+      <p>
+        <a href="https://github.com/SanjeevSanju1311/TermsGaurd-AI">GitHub</a> &nbsp;•&nbsp;
+        <a href="https://terms-gaurd-ai.vercel.app">Live Demo</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>✨ Lumina AI</h3>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
+        <img src="https://img.shields.io/badge/AI%20Assistant-6E56CF?style=flat" />
+      </p>
+      <p>Next-generation intelligent workspace and conversational assistant built for workflow automation and faster problem solving.</p>
+      <p>
+        ⭐ 38 &nbsp; <strong>AI Agent</strong>
+      </p>
+      <p>
+        <a href="https://github.com/SanjeevSanju1311/Lumina-AI">GitHub</a> &nbsp;•&nbsp;
+        <a href="https://lumina-ai-delta.vercel.app">Live Demo</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>👗 Moda AI Fashion Analyzer</h3>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vision%20AI-FF6B6B?style=flat" />
+        <img src="https://img.shields.io/badge/Styling-9333EA?style=flat" />
+      </p>
+      <p>Multimodal vision-based fashion and outfit analyzer with personalized aesthetic recommendations and style suggestions.</p>
+      <p>
+        ⭐ 29 &nbsp; <strong>Computer Vision</strong>
+      </p>
+      <p>
+        <a href="https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer">GitHub</a> &nbsp;•&nbsp;
+        <a href="https://moda-ai-fashion-analyzer.vercel.app">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>📝 Exam Pro Suite</h3>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+      </p>
+      <p>Full-stack assessment ecosystem for students and teachers with unified exam management and centralized backend services.</p>
+      <p>
+        ⭐ 45 &nbsp; <strong>Full-Stack</strong>
+      </p>
+      <p>
+        <a href="https://github.com/SanjeevSanju1311/Exam-Pro-Student">GitHub</a> &nbsp;•&nbsp;
+        <a href="https://exam-pro-student.vercel.app">Live Demo</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⚡ FlowCraft</h3>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/Workflows-7C3AED?style=flat" />
+      </p>
+      <p>Streamlined visual workflow orchestrator and automation canvas with interactive nodes, responsive linking, and fast execution.</p>
+      <p>
+        ⭐ 31 &nbsp; <strong>SaaS Tool</strong>
+      </p>
+      <p>
+        <a href="https://github.com/SanjeevSanju1311/FlowCraft">GitHub</a> &nbsp;•&nbsp;
+        <a href="https://flowcraft-brown.vercel.app">Live Demo</a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>💸 UPI Split</h3>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/FinTech-0F766E?style=flat" />
+        <img src="https://img.shields.io/badge/UPI-4285F4?style=flat" />
+      </p>
+      <p>Instant bill-splitting and expense settlement utility optimized for quick Indian UPI mobile transactions and group tab keeping.</p>
+      <p>
+        ⭐ 24 &nbsp; <strong>Mobile-First</strong>
+      </p>
+      <p>
+        <a href="https://github.com/SanjeevSanju1311/UPI-Split">GitHub</a> &nbsp;•&nbsp;
+        <a href="https://upi-split-topaz.vercel.app">Live Demo</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>📂 Complete Project Archive (27+ repositories)</strong></summary>
+
+| Project | Primary Language | Repository |
+|---|---|---|
+| Exam Pro Teacher | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-Pro-Teacher) |
+| Ramesh Holidays | CSS | [View](https://github.com/SanjeevSanju1311/Ramesh-Holidays) |
+| Amman RTO | HTML | [View](https://github.com/SanjeevSanju1311/Amman-RTO) |
+| FlowCraft | TypeScript | [View](https://github.com/SanjeevSanju1311/FlowCraft) |
+| StudyHub | TypeScript | [View](https://github.com/SanjeevSanju1311/StudyHub) |
+| UPI Split | JavaScript | [View](https://github.com/SanjeevSanju1311/UPI-Split) |
+| PalletteLab | JavaScript | [View](https://github.com/SanjeevSanju1311/PalletteLab) |
+| Exam Pro Backend | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-pro-Backend) |
+| TermsGuard AI | JavaScript | [View](https://github.com/SanjeevSanju1311/TermsGaurd-AI) |
+| Sanjeev Portfolio | JavaScript | [View](https://github.com/SanjeevSanju1311/sanjeev-portfolio) |
+| Moda AI Fashion Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer) |
+| Peak Web | TypeScript | [View](https://github.com/SanjeevSanju1311/peak-web) |
+| Xenthis Website | CSS | [View](https://github.com/SanjeevSanju1311/xenthis-website) |
+| AI Summarizer | TypeScript | [View](https://github.com/SanjeevSanju1311/AI-Summarizer) |
+| Exam Pro | TypeScript | [View](https://github.com/SanjeevSanju1311/Exam-pro) |
+| Catchey Vibe Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer) |
+| Linkify | JavaScript | [View](https://github.com/SanjeevSanju1311/Linkify) |
+| Lumina AI | TypeScript | [View](https://github.com/SanjeevSanju1311/Lumina-AI) |
+| CareerPath AI | — | [View](https://github.com/SanjeevSanju1311/CareerPath-AI) |
+| Portfolio | CSS | [View](https://github.com/SanjeevSanju1311/Portfolio-) |
+| Weather Application | — | [View](https://github.com/SanjeevSanju1311/weather-application) |
+| Smart Voting System | — | [View](https://github.com/SanjeevSanju1311/smart-voting-system) |
+| Stock Alert System | JavaScript | [View](https://github.com/SanjeevSanju1311/Stock-Alert-System) |
+| QR Code Generator 2.0 | JavaScript | [View](https://github.com/SanjeevSanju1311/qr-code-generator-2.0) |
+| Simple Calculator | JavaScript | [View](https://github.com/SanjeevSanju1311/simple-calculator-) |
+| QR Code Generator | CSS | [View](https://github.com/SanjeevSanju1311/qr-code-generator) |
+| To-Do List | CSS | [View](https://github.com/SanjeevSanju1311/to-do-list) |
+
+</details>
 
 ---
 
