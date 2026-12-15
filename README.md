@@ -37,37 +37,91 @@
 
 
 
-### 🌟 Recent Projects
+<div align="center">
 
-| # | Project | Primary Language | Repository |
-|---:|---|---|---|
-| 1 | Exam Pro Teacher | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-Pro-Teacher) |
-| 2 | Ramesh Holidays | CSS | [View](https://github.com/SanjeevSanju1311/Ramesh-Holidays) |
-| 3 | Amman RTO | HTML | [View](https://github.com/SanjeevSanju1311/Amman-RTO) |
-| 4 | FlowCraft | TypeScript | [View](https://github.com/SanjeevSanju1311/FlowCraft) |
-| 5 | StudyHub | TypeScript | [View](https://github.com/SanjeevSanju1311/StudyHub) |
-| 6 | UPI Split | JavaScript | [View](https://github.com/SanjeevSanju1311/UPI-Split) |
-| 7 | PalletteLab | JavaScript | [View](https://github.com/SanjeevSanju1311/PalletteLab) |
-| 8 | Exam Pro Backend | JavaScript | [View](https://github.com/SanjeevSanju1311/Exam-pro-Backend) |
-| 9 | TermsGuard AI | JavaScript | [View](https://github.com/SanjeevSanju1311/TermsGaurd-AI) |
-| 10 | Sanjeev Portfolio | JavaScript | [View](https://github.com/SanjeevSanju1311/sanjeev-portfolio) |
-| 11 | Moda AI Fashion Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer) |
-| 12 | Peak Web | TypeScript | [View](https://github.com/SanjeevSanju1311/peak-web) |
-| 13 | Xenthis Website | CSS | [View](https://github.com/SanjeevSanju1311/xenthis-website) |
-| 14 | AI Summarizer | TypeScript | [View](https://github.com/SanjeevSanju1311/AI-Summarizer) |
-| 15 | Exam Pro | TypeScript | [View](https://github.com/SanjeevSanju1311/Exam-pro) |
-| 16 | Catchey Vibe Analyzer | TypeScript | [View](https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer) |
-| 17 | Linkify | JavaScript | [View](https://github.com/SanjeevSanju1311/Linkify) |
-| 18 | Lumina AI | TypeScript | [View](https://github.com/SanjeevSanju1311/Lumina-AI) |
-| 19 | CareerPath AI | — | [View](https://github.com/SanjeevSanju1311/CareerPath-AI) |
-| 20 | Portfolio | CSS | [View](https://github.com/SanjeevSanju1311/Portfolio-) |
-| 21 | Weather Application | — | [View](https://github.com/SanjeevSanju1311/weather-application) |
-| 22 | Smart Voting System | — | [View](https://github.com/SanjeevSanju1311/smart-voting-system) |
-| 23 | Stock Alert System | JavaScript | [View](https://github.com/SanjeevSanju1311/Stock-Alert-System) |
-| 24 | QR Code Generator 2.0 | JavaScript | [View](https://github.com/SanjeevSanju1311/qr-code-generator-2.0) |
-| 25 | Simple Calculator | JavaScript | [View](https://github.com/SanjeevSanju1311/simple-calculator-) |
-| 26 | QR Code Generator | CSS | [View](https://github.com/SanjeevSanju1311/qr-code-generator) |
-| 27 | To-Do List | CSS | [View](https://github.com/SanjeevSanju1311/to-do-list) |
+## ✨ A Few Things I've Built
+
+**A small selection of ideas brought to life — from AI-powered tools to thoughtful web experiences.**
+
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 Exam Pro Teacher</h3>
+      <p>Create assessments, give students a focused exam experience, and review performance analytics.</p>
+      <img src="https://img.shields.io/badge/JavaScript-232F3E?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      &nbsp;
+      <a href="https://github.com/SanjeevSanju1311/Exam-Pro-Teacher"><img src="https://img.shields.io/badge/Explore%20project-111827?style=flat-square&logo=github&logoColor=white" alt="Explore Exam Pro Teacher" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔀 FlowCraft</h3>
+      <p>A browser-based visual studio for designing flowcharts, diagrams, and software architecture — with local autosave.</p>
+      <img src="https://img.shields.io/badge/TypeScript-232F3E?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      &nbsp;
+      <a href="https://github.com/SanjeevSanju1311/FlowCraft"><img src="https://img.shields.io/badge/Explore%20project-111827?style=flat-square&logo=github&logoColor=white" alt="Explore FlowCraft" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ TermsGuard AI</h3>
+      <p>Turn lengthy terms and privacy policies into plain-language summaries, risk flags, and answers about the fine print.</p>
+      <img src="https://img.shields.io/badge/JavaScript-232F3E?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      &nbsp;
+      <a href="https://github.com/SanjeevSanju1311/TermsGaurd-AI"><img src="https://img.shields.io/badge/Explore%20project-111827?style=flat-square&logo=github&logoColor=white" alt="Explore TermsGuard AI" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👗 Moda AI</h3>
+      <p>An AI stylist that reviews outfits and offers fashion insights, style scores, and seasonal recommendations.</p>
+      <img src="https://img.shields.io/badge/TypeScript-232F3E?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      &nbsp;
+      <a href="https://github.com/SanjeevSanju1311/Moda-AI-Fashion-Analyzer"><img src="https://img.shields.io/badge/Explore%20project-111827?style=flat-square&logo=github&logoColor=white" alt="Explore Moda AI" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💡 Lumina AI</h3>
+      <p>Transform PDFs, videos, and notes into concise insights, adaptive quizzes, and a more active learning experience.</p>
+      <img src="https://img.shields.io/badge/TypeScript-232F3E?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      &nbsp;
+      <a href="https://github.com/SanjeevSanju1311/Lumina-AI"><img src="https://img.shields.io/badge/Explore%20project-111827?style=flat-square&logo=github&logoColor=white" alt="Explore Lumina AI" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌴 Ramesh Holidays</h3>
+      <p>A polished landing page built to make a holiday brand feel welcoming from the very first visit.</p>
+      <img src="https://img.shields.io/badge/CSS-232F3E?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS" />
+      &nbsp;
+      <a href="https://github.com/SanjeevSanju1311/Ramesh-Holidays"><img src="https://img.shields.io/badge/Explore%20project-111827?style=flat-square&logo=github&logoColor=white" alt="Explore Ramesh Holidays" /></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>Browse more projects</strong></summary>
+  <p>
+    <a href="https://github.com/SanjeevSanju1311/Amman-RTO">Amman RTO</a> ·
+    <a href="https://github.com/SanjeevSanju1311/StudyHub">StudyHub</a> ·
+    <a href="https://github.com/SanjeevSanju1311/UPI-Split">UPI Split</a> ·
+    <a href="https://github.com/SanjeevSanju1311/PalletteLab">PalletteLab</a> ·
+    <a href="https://github.com/SanjeevSanju1311/Exam-pro-Backend">Exam Pro Backend</a> ·
+    <a href="https://github.com/SanjeevSanju1311/sanjeev-portfolio">Sanjeev Portfolio</a> ·
+    <a href="https://github.com/SanjeevSanju1311/peak-web">Peak Web</a> ·
+    <a href="https://github.com/SanjeevSanju1311/xenthis-website">Xenthis Website</a> ·
+    <a href="https://github.com/SanjeevSanju1311/AI-Summarizer">AI Summarizer</a> ·
+    <a href="https://github.com/SanjeevSanju1311/Exam-pro">Exam Pro</a> ·
+    <a href="https://github.com/SanjeevSanju1311/Catchey-Vibe-Analyzer">Catchey Vibe Analyzer</a> ·
+    <a href="https://github.com/SanjeevSanju1311/Linkify">Linkify</a> ·
+    <a href="https://github.com/SanjeevSanju1311/CareerPath-AI">CareerPath AI</a> ·
+    <a href="https://github.com/SanjeevSanju1311/Portfolio-">Portfolio</a> ·
+    <a href="https://github.com/SanjeevSanju1311/weather-application">Weather Application</a> ·
+    <a href="https://github.com/SanjeevSanju1311/smart-voting-system">Smart Voting System</a> ·
+    <a href="https://github.com/SanjeevSanju1311/Stock-Alert-System">Stock Alert System</a> ·
+    <a href="https://github.com/SanjeevSanju1311/qr-code-generator-2.0">QR Code Generator 2.0</a> ·
+    <a href="https://github.com/SanjeevSanju1311/simple-calculator-">Simple Calculator</a> ·
+    <a href="https://github.com/SanjeevSanju1311/qr-code-generator">QR Code Generator</a> ·
+    <a href="https://github.com/SanjeevSanju1311/to-do-list">To-Do List</a>
+  </p>
+</details>
 
 ---
 
